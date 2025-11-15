@@ -1,0 +1,67 @@
+
+body {
+  margin: 0;
+  background: linear-gradient(#b0e8ff, #e8c6ff);
+  font-family: 'Arial';
+  overflow: hidden;
+  height: 100vh;
+}
+
+.screen {
+  text-align: center;
+  padding-top: 120px;
+  animation: fadeIn 1s ease-out;
+}
+
+.button {
+  padding: 12px 20px;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.fairy {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background-image: url('https://i.imgur.com/srRv6yo.png');
+  background-size: cover;
+  animation: fly 6s linear infinite;
+}
+
+@keyframes fly {
+  0% { transform: translate(-100px, 50px); }
+  50% { transform: translate(110vw, 40vh); }
+  100% { transform: translate(-100px, 80vh); }
+}
+
+.fairy-dust {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: sparkle 1.5s infinite ease-in-out;
+}
+
+@keyframes sparkle {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(0.3); opacity: 0.3; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+input {
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  margin-top: 10px;
+  font-size: 18px;
+}
